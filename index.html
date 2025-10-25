@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Private Chat</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="chat-container">
+        <div class="chat-header">
+            <h1>Private Chat</h1>
+            <div class="user-selector">
+                <label for="userSelect">I am:</label>
+                <select id="userSelect">
+                    <option value="">Choose who you are</option>
+                    <option value="person1">Person 1</option>
+                    <option value="person2">Person 2</option>
+                </select>
+            </div>
+        </div>
+        
+        <div class="chat-messages" id="chatMessages">
+        </div>
+        
+        <div class="chat-input-container">
+            <input type="text" id="messageInput" placeholder="Type your message..." disabled>
+            <input type="file" id="photoInput" accept="image/*" style="display: none;" disabled>
+            <button id="photoButton" disabled>📷</button>
+            <button id="sendButton" disabled>Send</button>
+        </div>
+    </div>
+    
+    <script src="script.js"></script>
+</body>
+</html>
+
